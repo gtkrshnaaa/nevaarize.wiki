@@ -123,4 +123,4 @@ The `sync` module provides:
 - `--verify-jit` checks optimized JIT, no-opt JIT, and evaluator parity. Programs that print from concurrent workers without ordering are not suitable for byte-exact parity checks.
 - Each thread has its own collector, so GC pauses and allocation thresholds do not create shared-heap lock contention.
 
-See [Stdlib async](Stdlib-async), [Stdlib sync](Stdlib-sync), [Stdlib orchestrator](Stdlib-orchestrator), and [Stdlib harness](Stdlib-harness).
+See [Stdlib async](Standard-Library-async), [Stdlib sync](Standard-Library-sync), [Stdlib orchestrator](Standard-Library-orchestrator), and [Stdlib harness](Standard-Library-harness).

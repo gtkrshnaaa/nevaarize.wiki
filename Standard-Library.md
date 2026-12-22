@@ -27,24 +27,24 @@ nevaarize docs search <query>
 
 | Module | Description | Reference Guide |
 |:---|:---|:---|
-| `ai` | Deep learning models, layers, activations, loss functions, optimizers, and tensor operations | [ai](Stdlib-ai) |
-| `async` | Task handles from async functions: spawn, await, status, isTask, and explicit task release | [async](Stdlib-async) |
-| `simd` | Hardware-accelerated AVX2 and AVX-512 vector mathematical reductions and linear algebra | [simd](Stdlib-simd) |
-| `math` | Elementary, trigonometric, logarithmic, rounding, and pseudo-random mathematical functions | [math](Stdlib-math) |
-| `time` | Nanosecond-precision timing, benchmarking, clock queries, and execution sleep primitives | [time](Stdlib-time) |
-| `io` | Buffered and unbuffered console and file input/output routines | [io](Stdlib-io) |
-| `http` | Hardened HTTP/1.1 server, response/request maps, bounded keep-alive client with strict framing, and runtime stats | [http](Stdlib-http) |
-| `json` | RFC 8259 JSON parser, serializer, RFC 6901 pointer lookup, and RFC 7396 merge patching | [json](Stdlib-json) |
-| `csv` | High-throughput delimiter-separated tabular data parser and formatter | [csv](Stdlib-csv) |
-| `claw` | Web data crawling, HTML tag extraction, CSS selection, and export pipelines | [claw](Stdlib-claw) |
-| `string` | String manipulation, splitting, joining, repeat, UTF-8 validation, and character encoding operations | [string](Stdlib-string) |
-| `buffer` | Mutable byte/string buffers with reserved capacity, UTF-8 code point appends, limits, and deterministic release | [buffer](Stdlib-buffer) |
-| `harness` | Headless JSON transport, line framing, locked logs, structured JSON logs, metrics, and worker isolation | [harness](Stdlib-harness) |
-| `system` | Binary-safe file handles, filesystem metadata and mutation, environment, argv, subprocesses, and explicit exit | [system](Stdlib-system) |
-| `net` | TCP, UDP, and Unix domain stream sockets with capability gating | [net](Stdlib-net) |
-| `orchestrator` | Linux x86-64 supervised process jobs, process-group signals, bounded streaming output, timeouts, cancellation tokens, and health reporting | [orchestrator](Stdlib-orchestrator) |
-| `sync` | Mutexes, semaphores, channels, cancellation tokens, and 64-bit atomics | [sync](Stdlib-sync) |
-| `crypto` | Secure random bytes, SHA-256, HMAC-SHA-256, PBKDF2, constant-time equality, hex, and base64 | [crypto](Stdlib-crypto) |
+| `ai` | Deep learning models, layers, activations, loss functions, optimizers, and tensor operations | [ai](Standard-Library-ai) |
+| `async` | Task handles from async functions: spawn, await, status, isTask, and explicit task release | [async](Standard-Library-async) |
+| `simd` | Hardware-accelerated AVX2 and AVX-512 vector mathematical reductions and linear algebra | [simd](Standard-Library-simd) |
+| `math` | Elementary, trigonometric, logarithmic, rounding, and pseudo-random mathematical functions | [math](Standard-Library-math) |
+| `time` | Nanosecond-precision timing, benchmarking, clock queries, and execution sleep primitives | [time](Standard-Library-time) |
+| `io` | Buffered and unbuffered console and file input/output routines | [io](Standard-Library-io) |
+| `http` | Hardened HTTP/1.1 server, response/request maps, bounded keep-alive client with strict framing, and runtime stats | [http](Standard-Library-http) |
+| `json` | RFC 8259 JSON parser, serializer, RFC 6901 pointer lookup, and RFC 7396 merge patching | [json](Standard-Library-json) |
+| `csv` | High-throughput delimiter-separated tabular data parser and formatter | [csv](Standard-Library-csv) |
+| `claw` | Web data crawling, HTML tag extraction, CSS selection, and export pipelines | [claw](Standard-Library-claw) |
+| `string` | String manipulation, splitting, joining, repeat, UTF-8 validation, and character encoding operations | [string](Standard-Library-string) |
+| `buffer` | Mutable byte/string buffers with reserved capacity, UTF-8 code point appends, limits, and deterministic release | [buffer](Standard-Library-buffer) |
+| `harness` | Headless JSON transport, line framing, locked logs, structured JSON logs, metrics, and worker isolation | [harness](Standard-Library-harness) |
+| `system` | Binary-safe file handles, filesystem metadata and mutation, environment, argv, subprocesses, and explicit exit | [system](Standard-Library-system) |
+| `net` | TCP, UDP, and Unix domain stream sockets with capability gating | [net](Standard-Library-net) |
+| `orchestrator` | Linux x86-64 supervised process jobs, process-group signals, bounded streaming output, timeouts, cancellation tokens, and health reporting | [orchestrator](Standard-Library-orchestrator) |
+| `sync` | Mutexes, semaphores, channels, cancellation tokens, and 64-bit atomics | [sync](Standard-Library-sync) |
+| `crypto` | Secure random bytes, SHA-256, HMAC-SHA-256, PBKDF2, constant-time equality, hex, and base64 | [crypto](Standard-Library-crypto) |
 
 ## Global Built-in Functions
 

@@ -133,6 +133,6 @@ Read the full [Language Reference](Language-Reference) and [Syntax and Grammar](
 ## Next Steps
 
 - Install or build the project with [Installation](Installation) and run your first program with [Getting Started](Getting-Started).
-- Browse the [Standard Library](Standard-Library) and pick a module reference such as [json](Stdlib-json), [http](Stdlib-http), [crypto](Stdlib-crypto), or [orchestrator](Stdlib-orchestrator).
+- Browse the [Standard Library](Standard-Library) and pick a module reference such as [json](Standard-Library-json), [http](Standard-Library-http), [crypto](Standard-Library-crypto), or [orchestrator](Standard-Library-orchestrator).
 - Review the [Security Model](Security-Model) before deploying a service.
 - Read [Testing and Verification](Testing-and-Verification) to reproduce the verification gates locally.
